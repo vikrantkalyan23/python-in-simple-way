@@ -92,3 +92,8 @@ print(domain)
 priceTxt ="Price:  ₹240/-"
 cleanedPrice=priceTxt.replace("Price:","").replace("₹","").replace("/-","").strip()
 print(cleanedPrice)
+
+# Last 4 character/digit
+str1="VIKRANT K5432"
+
+print(str1[-4:])
