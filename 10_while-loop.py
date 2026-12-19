@@ -4,7 +4,7 @@ while i<=10:
     print(i)
     i+=1
     
-# Reverse 
+# Reverse counting
 
 n =10
 while n >=1:
@@ -18,3 +18,16 @@ while not num.isnumeric():
     num = input("Enter any value : ")
     
 print(f" {num} is a Valid Number")
+
+# loop through list
+fruits =["apple","banana","mango","grapes","orange"]
+
+f=0
+while f < len(fruits):
+    print(fruits[f])
+    f+=1
+
+# break
+
+
+# continue
