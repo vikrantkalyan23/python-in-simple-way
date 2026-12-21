@@ -20,6 +20,7 @@ while not num.isnumeric():
 print(f" {num} is a Valid Number")
 
 # loop through list
+
 fruits =["apple","banana","mango","grapes","orange"]
 
 f=0
